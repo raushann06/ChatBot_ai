@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:cursive;
+}
+
+body{
+    background:var(--secondary-color);
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height:100dvh;
+}
+
+:root{
+    --primary-color: #A9A587;
+    --light-primary-color: #390040;
+    --secondary-color: #DC9596;
+
+}
